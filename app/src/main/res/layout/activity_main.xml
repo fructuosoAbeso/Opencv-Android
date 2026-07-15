@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.camera.view.PreviewView
+            android:id="@+id/previewView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <ImageView
+            android:id="@+id/processedImageView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitCenter" />
+    </FrameLayout>
+
+    <Button
+        android:id="@+id/btnStart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Start" />
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Blur" />
+    <SeekBar android:id="@+id/seekBlur" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="10" />
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Edge" />
+    <SeekBar android:id="@+id/seekEdge" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="255" />
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Gradient" />
+    <SeekBar android:id="@+id/seekGradient" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="2" />
+</LinearLayout>

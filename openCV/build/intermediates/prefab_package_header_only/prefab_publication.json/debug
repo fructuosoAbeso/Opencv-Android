@@ -1,0 +1,17 @@
+{
+  "installationFolder": "/Users/cash/Desktop/FructuosoNguema_OpecCv/openCV/build/intermediates/prefab_package/debug/prefab",
+  "gradlePath": ":openCV",
+  "packageInfo": {
+    "packageName": "openCV",
+    "packageSchemaVersion": 2,
+    "packageDependencies": [],
+    "modules": [
+      {
+        "moduleName": "opencv_jni_shared",
+        "moduleHeaders": "/Users/cash/Desktop/FructuosoNguema_OpecCv/openCV/native/jni/include",
+        "moduleExportLibraries": [],
+        "abis": []
+      }
+    ]
+  }
+}

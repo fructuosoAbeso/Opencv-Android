@@ -1,0 +1,4 @@
+/Users/cash/Library/Android/sdk/cmake/3.22.1/bin/ninja \
+  -C \
+  /Users/cash/Desktop/FructuosoNguema_OpecCv/openCV/.cxx/Debug/3y3q4v6e/x86_64 \
+  opencv_jni_shared
